@@ -1,6 +1,6 @@
 {
   "name": "@sebastienrousseau/oxlint-config",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "description": "Shareable Oxlint configuration rules for 50x–100x faster Rust-powered JS/TS linting.",
   "author": "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>",
   "license": "Apache-2.0 OR MIT",
@@ -54,7 +54,7 @@
   },
   "sideEffects": false,
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.9",
+    "@sebastienrousseau/config-kit": "^0.0.10",
     "oxlint": "^1.30.0"
   },
   "configKit": {
